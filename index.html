@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Amrita Bishwas, an Accounting student specializing in financial analysis, auditing, and corporate finance.">
+    <title>Amrita Bishwas | Accounting & Financial Analyst Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LOCK SCREEN OVERLAY ==================== -->
+    <div id="lock-screen" class="lock-screen">
+        <div class="lock-screen-actions">
+            <button id="lock-theme-toggle-btn" class="theme-toggle-btn" title="Toggle Theme">
+                <i data-lucide="sun" class="sun-icon"></i>
+                <i data-lucide="moon" class="moon-icon"></i>
+            </button>
+        </div>
+        <div class="glow-bg glow-bg-1"></div>
+        <div class="glow-bg glow-bg-2"></div>
+        
+        <div class="lock-card">
+            <div class="lock-icon-container">
+                <i data-lucide="lock" class="lock-icon-main"></i>
+            </div>
+            
+            <h2>Secure Access</h2>
+            <p class="lock-subtitle">This portfolio is password protected.</p>
+            
+            <div class="lock-input-group">
+                <div class="input-wrapper">
+                    <i data-lucide="calendar" class="input-icon"></i>
+                    <input type="text" id="passcode-input" placeholder="DD/MM/YYYY" maxlength="10" autocomplete="off">
+                </div>
+                <button id="unlock-btn" class="unlock-btn">
+                    <span>Unlock</span>
+                    <i data-lucide="arrow-right"></i>
+                </button>
+            </div>
+            
+            <p class="lock-hint">
+                <i data-lucide="info" class="hint-icon"></i>
+                <span>Hint: Enter Amrita's Date of Birth (DD/MM/YYYY)</span>
+            </p>
+            
+            <div id="error-message" class="error-message">
+                <i data-lucide="alert-circle"></i>
+                <span>Incorrect passcode. Please try again.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN PORTFOLIO CONTENT ==================== -->
+    <div id="portfolio-container" class="portfolio-container locked">
+        
+        <!-- Navigation Header -->
+        <header class="main-header">
+            <div class="header-logo">
+                <span class="logo-text">Amrita<span class="accent">.B</span></span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle-btn" class="theme-toggle-btn" title="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button id="lock-site-btn" class="lock-site-btn" title="Lock Website">
+                    <i data-lucide="lock"></i>
+                    <span>Lock</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="glow-bg glow-bg-hero"></div>
+            <div class="hero-content">
+                <div class="hero-text-block">
+                    <span class="hero-badge">Accounting & Finance Scholar</span>
+                    <h1 class="hero-title">Balancing Numbers,<br>Forecasting <span class="gradient-text">Value.</span></h1>
+                    <p class="hero-description">
+                        Hi, I am <strong>Amrita Bishwas</strong>. A passionate Accounting student dedicated to uncovering strategic financial insights, optimizing tax efficiency, and building automated auditing pipelines.
+                    </p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <span class="stat-num">3.92</span>
+                            <span class="stat-label">Cumulative GPA</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">99.9%</span>
+                            <span class="stat-label">Ledger Accuracy</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-label">Key Financial Models</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i data-lucide="file-text"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-block">
+                    <div class="image-frame-glow"></div>
+                    <div class="image-frame">
+                        <img src="amrita_profile.png" alt="Amrita Bishwas Portrait" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Background</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card intro-card">
+                    <h3>My Journey</h3>
+                    <p>
+                        My journey into the world of accounting stems from a deep curiosity about how financial frameworks shape business decisions. As an accounting major, I view balance sheets and cash flows not just as static records, but as narratives of a company’s operational efficiency and strategic direction.
+                    </p>
+                    <p>
+                        I focus on blending classical accounting methodologies with modern technologies like advanced spreadsheet programming and database queries. My goal is to work as a financial auditor or corporate tax analyst where accuracy and data integrity are key.
+                    </p>
+                </div>
+                
+                <div class="about-card education-card">
+                    <h3>Academic Foundation</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-year">2023 - Present</span>
+                            <h4 class="timeline-title">B.Sc. in Business Administration (Accounting Major)</h4>
+                            <h5 class="timeline-institution">Jagannath University, Dhaka</h5>
+                            <p class="timeline-desc">Focusing on modern accounting practices, audit techniques, corporate taxation, and information systems.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">Course Highlights</span>
+                            <ul class="course-list">
+                                <li><i data-lucide="check-circle-2"></i> Financial Statement Auditing</li>
+                                <li><i data-lucide="check-circle-2"></i> Corporate Taxation & Laws</li>
+                                <li><i data-lucide="check-circle-2"></i> Cost & Management Accounting</li>
+                                <li><i data-lucide="check-circle-2"></i> Advanced Spreadsheet Modeling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Case Studies</span>
+                <h2 class="section-title">Selected Projects</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-badge">Financial Valuation</div>
+                    <div class="project-icon-wrapper">
+                        <i data-lucide="trending-up" class="project-icon"></i>
+                    </div>
+                    <h3>Corporate Financial Valuation Analysis</h3>
+                    <p class="project-desc">
+                        Conducted an extensive equity valuation of a public retail firm using a 3-Statement Financial Model, Discounted Cash Flow (DCF) projections, and trading multiples analysis.
+                    </p>
+                    <ul class="project-highlights">
+                        <li><i data-lucide="check"></i> Built dynamic 5-year forecasting model</li>
+                        <li><i data-lucide="check"></i> Conducted sensitivity analysis on WACC</li>
+                        <li><i data-lucide="check"></i> Delivered client-ready investment deck</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Excel</span>
+                        <span>DCF Valuation</span>
+                        <span>Financial Analysis</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-badge">Automation</div>
+                    <div class="project-icon-wrapper">
+                        <i data-lucide="cpu" class="project-icon"></i>
+                    </div>
+                    <h3>Automated Ledger Reconciliation</h3>
+                    <p class="project-desc">
+                        Developed a macro-enabled Excel tool leveraging VBA scripts to automate reconciliation between bank statement feeds and ERP general ledgers, optimizing error-checking.
+                    </p>
+                    <ul class="project-highlights">
+                        <li><i data-lucide="check"></i> Reduced reconciliation time by 85%</li>
+                        <li><i data-lucide="check"></i> Automated discrepancy flag routing</li>
+                        <li><i data-lucide="check"></i> Handled 12,000+ transaction lines</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>VBA</span>
+                        <span>ERP Systems</span>
+                        <span>Auditing</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-badge">Tax Consulting</div>
+                    <div class="project-icon-wrapper">
+                        <i data-lucide="percent" class="project-icon"></i>
+                    </div>
+                    <h3>Tax Optimizations Strategy Proposal</h3>
+                    <p class="project-desc">
+                        Analyzed corporate tax positions of a service provider company. Pinpointed key opportunities for R&D tax credits and capital expenditure deductions to reduce tax burdens.
+                    </p>
+                    <ul class="project-highlights">
+                        <li><i data-lucide="check"></i> Identified 14% tax credit potential</li>
+                        <li><i data-lucide="check"></i> Assessed compliance risks</li>
+                        <li><i data-lucide="check"></i> Prepared comprehensive tax report</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Tax Law</span>
+                        <span>Strategic Planning</span>
+                        <span>Compliance</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card">
+                    <div class="cert-icon-container">
+                        <i data-lucide="award" class="cert-icon"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>QuickBooks Online Certified ProAdvisor</h4>
+                        <p class="cert-issuer">Intuit QuickBooks</p>
+                        <span class="cert-date">Issued Jan 2026</span>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card">
+                    <div class="cert-icon-container">
+                        <i data-lucide="award" class="cert-icon"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Advanced Excel for Financial Modeling</h4>
+                        <p class="cert-issuer">Corporate Finance Institute (CFI)</p>
+                        <span class="cert-date">Issued Oct 2025</span>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card">
+                    <div class="cert-icon-container">
+                        <i data-lucide="award" class="cert-icon"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Introduction to Auditing Foundations</h4>
+                        <p class="cert-issuer">Coursera Authorized Course</p>
+                        <span class="cert-date">Issued Jun 2025</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info-block">
+                    <h3>Let's discuss opportunities.</h3>
+                    <p>Whether you're looking for an accounting intern, a junior auditor, or want to talk spreadsheets and finance — feel free to drop a message!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <span class="detail-label">Email</span>
+                                <a href="mailto:amrita.bishwas.acctg@gmail.com" class="detail-val">amrita.bishwas.acctg@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Dhaka, Bangladesh</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/amritabiswas552/" target="_blank" class="social-link" title="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-block">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="Internship Inquiry">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="submit-btn">
+                            <span>Send Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                    
+                    <div id="contact-success" class="contact-success">
+                        <div class="success-icon-wrapper">
+                            <i data-lucide="check-circle" class="success-icon"></i>
+                        </div>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting me. I will get back to you as soon as possible.</p>
+                        <button id="reset-form-btn" class="btn btn-secondary">Send Another Message</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>&copy; 2026 Amrita Bishwas. All rights reserved.</p>
+            <p class="footer-secured"><i data-lucide="shield-check"></i> Secured Web Access</p>
+        </footer>
+
+        <!-- Mobile Bottom Navigation -->
+        <nav class="mobile-tab-bar">
+            <a href="#home" class="mobile-tab-item active">
+                <i data-lucide="home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#about" class="mobile-tab-item">
+                <i data-lucide="user"></i>
+                <span>About</span>
+            </a>
+            <a href="#projects" class="mobile-tab-item">
+                <i data-lucide="briefcase"></i>
+                <span>Projects</span>
+            </a>
+            <a href="#certifications" class="mobile-tab-item">
+                <i data-lucide="award"></i>
+                <span>Credentials</span>
+            </a>
+            <a href="#contact" class="mobile-tab-item">
+                <i data-lucide="mail"></i>
+                <span>Contact</span>
+            </a>
+        </nav>
+
+    </div>
+
+    <!-- Core Script -->
+    <script src="script.js"></script>
+</body>
+</html>
